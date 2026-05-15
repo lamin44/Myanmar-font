@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Myanmar3sh';
+    src: url('Myanmar3sh.woff2') format('woff2'),
+        url('Myanmar3sh.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
